@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mengxiao (Michelle) Liu</title>
+<meta name="description" content="Mengxiao (Michelle) Liu, Assistant Professor of Economics at Lehigh University. International trade, firm boundaries, innovation and global value chains.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE  formal, calm academic homepage; a small multi-page site, nav to footer
+   IDEA   a trade economist's site that reads like a well-set working-paper series
+   PICTURE the portrait itself on the home page; no decorative graphic
+   COLOUR white ground, deep shipping-container blue band, container orange accent; night: same blue darkened
+   TYPE   Archivo for name and headings, Source Serif 4 for text and paper titles
+   LAYOUT four pages (Home, Research, Teaching, CV) behind one nav; home = bio left, photo right; phone: photo, name, bio stacked */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#0e141c);
+--ink:light-dark(#14181f,#e7ecf2);
+--mute:light-dark(#4d5663,#a8b2bf);
+--rule:light-dark(#dde2e8,#263241);
+--band:light-dark(#1d4e89,#132c4d);
+--bandmute:#c9d8ec;
+--acc:#f2652a;
+--chip:light-dark(#eef3f9,#18263a)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip;min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+a{color:inherit}
+h1,h2,h3,.nav,.btn,.chip{font-family:Archivo,"Helvetica Neue",Arial,sans-serif}
+.wrap{max-width:1100px;margin:0 auto}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.top{background:var(--band);color:#fff}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px;padding:18px max(5vw,16px);max-width:calc(1100px + 10vw);margin:0 auto}
+.nav>a{font-size:17px;font-weight:700;letter-spacing:-.01em;text-decoration:none}
+.nav ul{display:flex;flex-wrap:wrap;gap:4px 22px;list-style:none;margin:0;padding:0;font-size:15px}
+.nav ul a{text-decoration:none;color:var(--bandmute);padding:8px 0;display:inline-block;border-bottom:2px solid transparent}
+.nav ul a:hover{color:#fff}
+.nav ul a[aria-current=page]{color:#fff;border-bottom-color:var(--acc)}
+.btn:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.ptitle{padding-top:8px;padding-bottom:clamp(24px,3vw,40px)}
+h1{font-size:clamp(34px,4.6vw,52px);line-height:1.05;letter-spacing:-.02em;margin:0;text-wrap:balance;font-weight:700}
+.ptitle p{margin:8px 0 0;color:var(--bandmute);max-width:62ch}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:6px;font-size:15px;font-weight:500;text-decoration:none;border:1px solid currentColor;white-space:nowrap}
+.btn.main{background:var(--acc);border-color:var(--acc);color:#fff}
+h2{font-size:clamp(26px,3vw,34px);line-height:1.1;letter-spacing:-.02em;margin:0 0 6px;font-weight:700}
+h3{font-size:15px;font-weight:700;color:var(--mute);margin:40px 0 4px;padding-bottom:10px;border-bottom:2px solid var(--ink)}
+h3:first-child{margin-top:0}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+
+<style>
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,300px);gap:clamp(28px,5vw,72px);align-items:center;padding-top:8px}
+.role{color:var(--bandmute);margin:10px 0 0;font-size:18px}
+.bio{margin:22px 0 0;color:#eef3fa;max-width:60ch}
+.fields{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.fields span{font:500 14px/1 Archivo,Arial,sans-serif;border:1px solid #5d8cc4;border-radius:99px;padding:8px 13px}
+.links{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.top .btn:not(.main){color:#fff;border-color:#6f99cc}
+.photo{aspect-ratio:4/5;width:100%;border-radius:8px;background:linear-gradient(160deg,#2c63a5,#163b69);border:1px solid #3d72b0;display:grid;place-items:center;text-align:center;color:var(--bandmute);font:500 14px/1.3 Archivo,Arial,sans-serif;box-shadow:0 18px 40px -18px #04142b}
+.photo{position:relative;overflow:hidden}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.photo span{display:block;font-size:48px;font-weight:700;color:#fff;margin-bottom:8px}
+@media(max-width:760px){.hero{grid-template-columns:minmax(0,1fr)}.photo{order:-1;width:160px}}
+</style>
+<header class="top">
+  <nav class="nav" aria-label="Main">
+    <a href="#home">Mengxiao (Michelle) Liu</a>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#research">Research</a></li>
+      <li><a href="#teaching">Teaching</a></li>
+      <li><a href="#cv">CV</a></li>
+    </ul>
+  </nav>
+  <div class="band" data-page="home" style="padding-top:8px">
+    <div class="wrap hero">
+      <div>
+        <h1>Mengxiao (Michelle) Liu</h1>
+        <p class="role">Assistant Professor of Economics, College of Business, Lehigh University</p>
+        <p class="bio">I study how firms organize production across borders: when they integrate suppliers or buy from them at arm's length, how they innovate, and what that means for trade and comparative advantage. My work combines structural models with firm-level trade, ownership and patent data, much of it from China. I received my PhD from the University of Toronto and taught at Syracuse University before joining Lehigh.</p>
+        <div class="fields" aria-label="Research fields"><span>International trade</span><span>Firm boundaries</span><span>Innovation</span><span>Global value chains</span></div>
+        <div class="links">
+          <a class="btn main" href="#research">Research</a>
+          <a class="btn" href="https://scholar.google.com/citations?user=HpPBhOYAAAAJ">Google Scholar</a>
+        </div>
+      </div>
+      <div class="photo"><div><span>ML</span>Your photo</div><img src="photo.jpg" alt="Mengxiao (Michelle) Liu" onerror="this.remove()"></div>
+    </div>
+  </div>
+  <div class="band ptitle" data-page="research teaching cv" hidden>
+    <div class="wrap"><h1 id="pt"></h1><p id="ps"></p></div>
+  </div>
+</header>
+
+<main>
+<style>
+.home2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:clamp(24px,5vw,72px)}
+.news{list-style:none;margin:0;padding:0}
+.news li{display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:12px;padding:14px 0;border-bottom:1px solid var(--rule)}
+.news b{font:700 14px/1.6 Archivo,Arial,sans-serif;color:var(--mute);white-space:nowrap}
+.sel a{display:block;padding:14px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-weight:600;font-size:18px;line-height:1.35}
+.sel a:hover .t{text-decoration:underline;text-underline-offset:4px}
+.sel small{display:block;font-weight:400;font-size:15px;color:var(--mute);margin-top:4px}
+.more{display:inline-block;margin-top:16px;font:500 15px Archivo,Arial,sans-serif;color:var(--band)}
+@media(max-width:760px){.home2{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" data-page="home">
+  <div class="wrap home2">
+    <div>
+      <h3>News</h3>
+      <ul class="news">
+        <li><b>Nov 2026</b><span>“Relationship-Specificity, Firm Boundary Decisions, and Comparative Advantage” accepted at the <i>Canadian Journal of Economics</i>.</span></li>
+        <li><b>2025</b><span>“Quality Innovation, Cost Innovation, Exporting, and Firm Productivity Evolution” published in <i>JEBO</i>.</span></li>
+      </ul>
+    </div>
+    <div>
+      <h3>Selected publications</h3>
+      <div class="sel" id="sel"></div>
+      <a class="more" href="#research">All research →</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.paper{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 24px;padding:22px 0;border-bottom:1px solid var(--rule)}
+.paper .t{font-size:20px;line-height:1.3;font-weight:600;margin:0}
+.paper .meta{margin:0;color:var(--mute);font-size:16px}
+.paper .meta i{color:var(--ink)}
+.yr{grid-column:2;grid-row:1;font:700 15px/1.4 Archivo,Arial,sans-serif;color:var(--mute);white-space:nowrap;text-align:right}
+.acts{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+.acts .btn{min-height:36px;font-size:14px;padding:0 12px;color:var(--band);border-color:var(--rule)}
+:root[data-theme=dark] .acts .btn,:root[data-theme=dark] .more{color:#9cc1ef}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .acts .btn,:root:not([data-theme=light]) .more{color:#9cc1ef}}
+.chip{font-size:13px;font-weight:700;border-radius:4px;padding:5px 9px;background:var(--acc);color:#fff;white-space:nowrap}
+.chip.q{background:var(--chip);color:var(--ink)}
+details{grid-column:1/-1}
+summary{cursor:pointer;font:500 14px/1 Archivo,Arial,sans-serif;color:var(--mute);min-height:36px;display:inline-flex;align-items:center;gap:6px}
+details p{margin:6px 0 0;max-width:72ch;font-size:16px}
+.prev{font-size:14px;color:var(--mute)}
+.wip{list-style:none;padding:0;margin:0}
+.wip li{padding:14px 0;border-bottom:1px solid var(--rule);font-size:18px}
+.wip li span{color:var(--mute);font-size:16px}
+@media(max-width:600px){.paper{grid-template-columns:minmax(0,1fr)}.yr{grid-column:1;grid-row:auto;text-align:left}.paper .t{font-size:18px}}
+</style>
+<section class="band" data-page="research" hidden>
+  <div class="wrap">
+    <h3>Publications</h3>
+    <div id="pubs"></div>
+    <h3>Working papers</h3>
+    <div id="wps"></div>
+    <h3>Work in progress</h3>
+    <ul class="wip">
+      <li>All Together Now: An Empirical Investigation into the Competing Theories of Firm Boundary Decisions <span>with Ernest Lai and Manoj Malhotra</span></li>
+      <li>Learning by Investing <span>with Yang Liang, Jiajun Lu and Shuo Zhang</span></li>
+      <li>Patents and Trade at the Product Level <span>with Ruiqi Sun</span></li>
+      <li>Sanctions and Patent Citations <span>with Nune Hovhannisyan and Anna Miromanova</span></li>
+      <li>Product Innovation, Process Innovation, and the Technology Life Cycle <span>with Don Bowen</span></li>
+      <li>Essentiality in an Input-Output Network <span>with Hong Ma</span></li>
+    </ul>
+  </div>
+</section>
+
+<style>
+.cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,4vw,56px)}
+.course{display:grid;grid-template-columns:5.2em minmax(0,1fr) auto;gap:4px 14px;align-items:baseline;padding:14px 0;border-bottom:1px solid var(--rule)}
+.course b{font:700 15px/1.4 Archivo,Arial,sans-serif;white-space:nowrap}
+.course a{font:500 14px/1 Archivo,Arial,sans-serif;color:var(--mute);white-space:nowrap}
+.course small{grid-column:2/-1;color:var(--mute);font-size:14px}
+@media(max-width:600px){.cols{grid-template-columns:minmax(0,1fr)}.course{grid-template-columns:4.6em minmax(0,1fr)}.course a{grid-column:2}}
+</style>
+<section class="band" data-page="teaching" hidden>
+  <div class="wrap cols">
+    <div>
+      <h3>Lehigh University</h3>
+      <div class="course"><b>ECO 339</b><span>International Trade</span></div>
+      <div class="course"><b>ECO 342</b><span>Economic Development in China</span></div>
+      <div class="course"><b>ECO 045</b><span>Statistical Methods</span></div>
+    </div>
+    <div>
+      <h3>Syracuse University</h3>
+      <div class="course"><b>ECN 865</b><span>Topics in International Trade</span><small>PhD course</small></div>
+      <div class="course"><b>ECN 465</b><span>International Trade: Theory and Evidence</span></div>
+      <div class="course"><b>ECN 310</b><span>The Chinese Economy</span></div>
+    </div>
+  </div>
+</section>
+
+<style>
+.cv{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.cv p{margin:0 0 18px;color:var(--mute)}
+.cv .btn.main{background:var(--band);border-color:var(--band)}
+.contact dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 20px;margin:0}
+.contact dt{font:700 14px/1.6 Archivo,Arial,sans-serif;color:var(--mute)}
+.contact dd{margin:0}
+@media(max-width:600px){.cv{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="band" data-page="cv" hidden>
+  <div class="wrap cv">
+    <div>
+      <h3>Curriculum vitae</h3>
+      <p style="margin-top:16px">An updated CV will be posted here shortly. In the meantime, please email me for a copy.</p>
+    </div>
+    <div class="contact">
+      <h3>Contact</h3>
+      <dl style="margin-top:16px">
+        <dt>Email</dt><dd>mel622@lehigh.edu</dd>
+        <dt>Office</dt><dd>Rauch Business Center 459<br>Lehigh University, Bethlehem, PA</dd>
+      </dl>
+    </div>
+  </div>
+</section>
+</main>
+
+<style>
+footer{background:var(--band);color:var(--bandmute);font:500 14px/1.5 Archivo,Arial,sans-serif}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+</style>
+<footer class="band" style="padding-block:22px">
+  <div class="wrap"><span>Mengxiao (Michelle) Liu, Lehigh University · mel622@lehigh.edu</span><span>Last updated December 2026</span></div>
+</footer>
+
+<script>
+{
+const pubs=[
+ {t:"Relationship-Specificity, Firm Boundary Decisions, and Comparative Advantage",w:"",v:"Canadian Journal of Economics",y:"Forthcoming",chip:"Forthcoming",
+  b:[],
+  a:"Relationship-specific inputs shape both whether firms integrate their suppliers and which countries specialize in which goods. The paper builds this into a model of firm boundaries and tests it with buyer-seller and customs data.",
+  p:"Earlier titles: Judicial Quality, Relative Efficiency, and Firm Boundary Decisions; Relationship-Specificity, Relative Production Efficiency, and Firm Boundary Decisions"},
+ {t:"Quality Innovation, Cost Innovation, Exporting, and Firm Productivity Evolution: Evidence from the Chinese Electronics Industry",w:"with Luhang Wang and Yimin Yi",v:"Journal of Economic Behavior & Organization 239, 107232",y:"2025",
+  b:[],
+  a:"A dynamic structural model of Chinese electronics firms shows that quality innovation raises domestic revenue but costs more, while cost innovation does more to support exporting. Fixed-cost subsidies for cost innovation and exporting draw the largest response; small, young firms respond by exporting and large, experienced firms by innovating."},
+ {t:"The Missing Option in Firm Boundary Decisions",w:"",v:"European Economic Review 132, 103602",y:"2021",
+  b:[],
+  a:"Property-rights models in which either firm can own the other show that both buyer and seller characteristics drive ownership. Tests on 209,062 buyer-seller relationships in 154 countries and territories explain why backward and forward integration coexist.",
+  p:"Earlier title: Global Supply Chains without Principals"},
+ {t:"What's the Big Idea? Multi-Function Products, Firm Scope and Firm Boundaries",w:"with Daniel Trefler",v:"Journal of Economic Behavior & Organization 180, 381–406",y:"2020",
+  b:[],
+  a:"In a hold-up model of multi-function products, a firm's bargaining power falls as it adds suppliers, and integration partly offsets this. Using 29 million patent applications and data on 55,000 companies, the paper finds that in ideas-oriented industries more productive firms have more suppliers and integrate them more often.",
+  p:"Earlier title: Contracts, Product Design, and Firm Boundary Decisions"}
+];
+const wps=[
+ {t:"Is the Smile Curve Inverted in China? Value-Chain Position, Ownership, and the Profit Share",w:"with Jim Huangnan Shen and Tingyu Hou",v:"",y:"",chip:"Under review",q:1,b:[],
+  a:"Using China's benchmark input-output tables and firm-level census data, the paper tests whether value-chain ends or the middle earn the most. Both the smile and the frown show up only in the 2017 table and reflect sector mix rather than position; ownership and trade exposure matter more for profit shares.",
+  p:"Earlier title: Endowment Structure, Industry Dynamics and Domestic Value Chains in China"},
+ {t:"Exporters Learn by Importing: Selection, Learning, and the Omitted Margin in Chinese Manufacturing",w:"with Yimin Yi and Naixin Wang",v:"",y:"",chip:"Draft",b:[],
+  a:"A dynamic model of joint export and import decisions for Chinese manufacturers separates selection from learning. Selection explains almost all of the exporter premium, learning comes through importing, and leaving the import margin out makes selection look like learning by exporting.",
+  p:"Earlier title: Import, Export, and Firm Productivity Evolution in China"}
+];
+const row=p=>`<article class="paper">
+ <p class="t">${p.t}</p>${p.y&&!p.chip?`<span class="yr">${p.y}</span>`:""}
+ ${p.w||p.v?`<p class="meta">${p.w?p.w+(p.v?". ":""):""}${p.v?`<i>${p.v}</i>`:""}</p>`:""}
+ <div class="acts">${p.chip?`<span class="chip${p.q?" q":""}">${p.chip}</span>`:""}${p.b.map(x=>`<a class="btn" href="#research">${x}</a>`).join("")}</div>
+ ${p.a?`<details><summary>Abstract</summary><p>${p.a}</p>${p.p?`<p class="prev">${p.p}</p>`:""}</details>`:""}
+</article>`;
+document.getElementById("pubs").innerHTML=pubs.map(row).join("");
+document.getElementById("wps").innerHTML=wps.map(row).join("");
+document.getElementById("sel").innerHTML=pubs.slice(0,3).map(p=>`<a href="#research"><span class="t">${p.t}</span><small>${p.w?p.w+". ":""}<i>${p.v.split(/ \d/)[0]}</i>, ${p.y}</small></a>`).join("");
+
+const heads={research:["Research","Firm boundaries, innovation and trade, with firm-level and patent data."],teaching:["Teaching","Undergraduate and PhD courses in trade, development and statistics."],cv:["CV and contact","How to reach me."]};
+const show=()=>{
+ let id=location.hash.slice(1);if(id==="contact")id="cv";if(!["home","research","teaching","cv"].includes(id))id="home";
+ document.querySelectorAll("[data-page]").forEach(e=>e.hidden=!e.dataset.page.split(" ").includes(id));
+ document.querySelectorAll(".nav ul a").forEach(a=>{a.removeAttribute("aria-current");if(a.getAttribute("href")==="#"+id)a.setAttribute("aria-current","page")});
+ if(heads[id]){document.getElementById("pt").textContent=heads[id][0];document.getElementById("ps").textContent=heads[id][1]}
+ window.scrollTo(0,0);
+};
+window.addEventListener("hashchange",show);show();
+}
+</script>
+</body>
+</html>
