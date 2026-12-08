@@ -57,6 +57,7 @@ h3:first-child{margin-top:0}
 <style>
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(220px,300px);gap:clamp(28px,5vw,72px);align-items:center;padding-top:8px}
 .role{color:var(--bandmute);margin:10px 0 0;font-size:18px}
+.role a{color:#fff;text-underline-offset:3px}
 .bio{margin:22px 0 0;color:#eef3fa;max-width:60ch}
 .fields{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
 .fields span{font:500 14px/1 Archivo,Arial,sans-serif;border:1px solid #5d8cc4;border-radius:99px;padding:8px 13px}
@@ -81,12 +82,14 @@ h3:first-child{margin-top:0}
     <div class="wrap hero">
       <div>
         <h1>Mengxiao (Michelle) Liu</h1>
-        <p class="role">Assistant Professor of Economics, College of Business, Lehigh University</p>
+        <p class="role">Assistant Professor, <a href="https://business.lehigh.edu/departments/economics">Department of Economics</a>, College of Business, Lehigh University · <a href="https://business.lehigh.edu/directory/mengxiao-liu">Lehigh profile</a></p>
         <p class="bio">I study how firms organize production across borders: when they integrate suppliers or buy from them at arm's length, how they innovate, and what that means for trade and comparative advantage. My work combines structural models with firm-level trade, ownership and patent data, much of it from China. I received my PhD from the University of Toronto and taught at Syracuse University before joining Lehigh.</p>
         <div class="fields" aria-label="Research fields"><span>International trade</span><span>Firm boundaries</span><span>Innovation</span><span>Global value chains</span></div>
         <div class="links">
-          <a class="btn main" href="#research">Research</a>
+          <a class="btn main" href="cv.pdf">CV (PDF)</a>
+          <a class="btn" href="#research">Research</a>
           <a class="btn" href="https://scholar.google.com/citations?user=HpPBhOYAAAAJ">Google Scholar</a>
+          <a class="btn" href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=3734556">SSRN</a>
         </div>
       </div>
       <div class="photo"><div><span>ML</span>Your photo</div><img src="photo.jpg" alt="Mengxiao (Michelle) Liu" onerror="this.remove()"></div>
@@ -177,8 +180,8 @@ details p{margin:6px 0 0;max-width:72ch;font-size:16px}
   <div class="wrap cols">
     <div>
       <h3>Lehigh University</h3>
-      <div class="course"><b>ECO 339</b><span>International Trade</span></div>
-      <div class="course"><b>ECO 342</b><span>Economic Development in China</span></div>
+      <div class="course"><b>ECO 339</b><span>International Trade</span><a href="teaching/ECO-339-Syllabus-Fall-2026.pdf">Syllabus</a></div>
+      <div class="course"><b>ECO 342</b><span>The Chinese Economy</span><a href="teaching/ECO-342-Syllabus-Fall-2026.pdf">Syllabus</a></div>
       <div class="course"><b>ECO 045</b><span>Statistical Methods</span></div>
     </div>
     <div>
@@ -203,12 +206,13 @@ details p{margin:6px 0 0;max-width:72ch;font-size:16px}
   <div class="wrap cv">
     <div>
       <h3>Curriculum vitae</h3>
-      <p style="margin-top:16px">An updated CV will be posted here shortly. In the meantime, please email me for a copy.</p>
+      <p style="margin-top:16px">Education, papers, presentations, referee work and service.</p>
+      <a class="btn main" href="cv.pdf">Download CV (PDF)</a>
     </div>
     <div class="contact">
       <h3>Contact</h3>
       <dl style="margin-top:16px">
-        <dt>Email</dt><dd>mel622@lehigh.edu</dd>
+        <dt>Email</dt><dd><a href="mailto:mel622@lehigh.edu">mel622@lehigh.edu</a></dd>
         <dt>Office</dt><dd>Rauch Business Center 459<br>Lehigh University, Bethlehem, PA</dd>
       </dl>
     </div>
@@ -228,40 +232,40 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 2
 {
 const pubs=[
  {t:"Relationship-Specificity, Firm Boundary Decisions, and Comparative Advantage",w:"",v:"Canadian Journal of Economics",y:"Forthcoming",chip:"Forthcoming",
-  b:[],
+  b:[["Accepted manuscript (PDF)","papers/Liu-relationship-specificity-CJE.pdf"]],
   a:"Relationship-specific inputs shape both whether firms integrate their suppliers and which countries specialize in which goods. The paper builds this into a model of firm boundaries and tests it with buyer-seller and customs data.",
   p:"Earlier titles: Judicial Quality, Relative Efficiency, and Firm Boundary Decisions; Relationship-Specificity, Relative Production Efficiency, and Firm Boundary Decisions"},
  {t:"Quality Innovation, Cost Innovation, Exporting, and Firm Productivity Evolution: Evidence from the Chinese Electronics Industry",w:"with Luhang Wang and Yimin Yi",v:"Journal of Economic Behavior & Organization 239, 107232",y:"2025",
-  b:[],
+  b:[["Journal","https://doi.org/10.1016/j.jebo.2025.107232"]],
   a:"A dynamic structural model of Chinese electronics firms shows that quality innovation raises domestic revenue but costs more, while cost innovation does more to support exporting. Fixed-cost subsidies for cost innovation and exporting draw the largest response; small, young firms respond by exporting and large, experienced firms by innovating."},
  {t:"The Missing Option in Firm Boundary Decisions",w:"",v:"European Economic Review 132, 103602",y:"2021",
-  b:[],
+  b:[["Journal","https://doi.org/10.1016/j.euroecorev.2020.103602"]],
   a:"Property-rights models in which either firm can own the other show that both buyer and seller characteristics drive ownership. Tests on 209,062 buyer-seller relationships in 154 countries and territories explain why backward and forward integration coexist.",
   p:"Earlier title: Global Supply Chains without Principals"},
  {t:"What's the Big Idea? Multi-Function Products, Firm Scope and Firm Boundaries",w:"with Daniel Trefler",v:"Journal of Economic Behavior & Organization 180, 381–406",y:"2020",
-  b:[],
+  b:[["Journal","https://doi.org/10.1016/j.jebo.2020.10.009"],["NBER WP 26320","https://www.nber.org/papers/w26320"]],
   a:"In a hold-up model of multi-function products, a firm's bargaining power falls as it adds suppliers, and integration partly offsets this. Using 29 million patent applications and data on 55,000 companies, the paper finds that in ideas-oriented industries more productive firms have more suppliers and integrate them more often.",
   p:"Earlier title: Contracts, Product Design, and Firm Boundary Decisions"}
 ];
 const wps=[
- {t:"Is the Smile Curve Inverted in China? Value-Chain Position, Ownership, and the Profit Share",w:"with Jim Huangnan Shen and Tingyu Hou",v:"",y:"",chip:"Under review",q:1,b:[],
+ {t:"Is the Smile Curve Inverted in China? Value-Chain Position, Ownership, and the Profit Share",w:"with Jim Huangnan Shen and Tingyu Hou",v:"",y:"",chip:"Under review",q:1,b:[["PDF","papers/Shen-Hou-Liu-smile-curve.pdf"]],
   a:"Using China's benchmark input-output tables and firm-level census data, the paper tests whether value-chain ends or the middle earn the most. Both the smile and the frown show up only in the 2017 table and reflect sector mix rather than position; ownership and trade exposure matter more for profit shares.",
   p:"Earlier title: Endowment Structure, Industry Dynamics and Domestic Value Chains in China"},
- {t:"Exporters Learn by Importing: Selection, Learning, and the Omitted Margin in Chinese Manufacturing",w:"with Yimin Yi and Naixin Wang",v:"",y:"",chip:"Draft",b:[],
+ {t:"Exporters Learn by Importing: Selection, Learning, and the Omitted Margin in Chinese Manufacturing",w:"with Yimin Yi and Naixin Wang",v:"",y:"",chip:"Draft, available on request",b:[],
   a:"A dynamic model of joint export and import decisions for Chinese manufacturers separates selection from learning. Selection explains almost all of the exporter premium, learning comes through importing, and leaving the import margin out makes selection look like learning by exporting.",
   p:"Earlier title: Import, Export, and Firm Productivity Evolution in China"}
 ];
 const row=p=>`<article class="paper">
  <p class="t">${p.t}</p>${p.y&&!p.chip?`<span class="yr">${p.y}</span>`:""}
  ${p.w||p.v?`<p class="meta">${p.w?p.w+(p.v?". ":""):""}${p.v?`<i>${p.v}</i>`:""}</p>`:""}
- <div class="acts">${p.chip?`<span class="chip${p.q?" q":""}">${p.chip}</span>`:""}${p.b.map(x=>`<a class="btn" href="#research">${x}</a>`).join("")}</div>
+ <div class="acts">${p.chip?`<span class="chip${p.q?" q":""}">${p.chip}</span>`:""}${p.b.map(x=>`<a class="btn" href="${x[1]}">${x[0]}</a>`).join("")}</div>
  ${p.a?`<details><summary>Abstract</summary><p>${p.a}</p>${p.p?`<p class="prev">${p.p}</p>`:""}</details>`:""}
 </article>`;
 document.getElementById("pubs").innerHTML=pubs.map(row).join("");
 document.getElementById("wps").innerHTML=wps.map(row).join("");
 document.getElementById("sel").innerHTML=pubs.slice(0,3).map(p=>`<a href="#research"><span class="t">${p.t}</span><small>${p.w?p.w+". ":""}<i>${p.v.split(/ \d/)[0]}</i>, ${p.y}</small></a>`).join("");
 
-const heads={research:["Research","Firm boundaries, innovation and trade, with firm-level and patent data."],teaching:["Teaching","Undergraduate and PhD courses in trade, development and statistics."],cv:["CV and contact","How to reach me."]};
+const heads={research:["Research","Firm boundaries, innovation and trade, with firm-level and patent data."],teaching:["Teaching","Undergraduate and PhD courses in trade, development and statistics."],cv:["CV and contact","Full CV as a PDF, plus how to reach me."]};
 const show=()=>{
  let id=location.hash.slice(1);if(id==="contact")id="cv";if(!["home","research","teaching","cv"].includes(id))id="home";
  document.querySelectorAll("[data-page]").forEach(e=>e.hidden=!e.dataset.page.split(" ").includes(id));
